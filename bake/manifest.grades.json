@@ -1,0 +1,1978 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "callisto",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/callisto.FHD.ktx2",
+     "bytes": 1816561,
+     "width": 1920,
+     "height": 960,
+     "sha256": "14378837d6e776859d3c2124ac8411ea951577514f28b50d8dd12deca84adcdd"
+    },
+    "QHD": {
+     "key": "textures/callisto.QHD.ktx2",
+     "bytes": 3165893,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "e29d5c27bf8fbc013afb5061ccaa6ce38c08946d73c65516ba463113445ee68d"
+    },
+    "4K": {
+     "key": "textures/callisto.4K.ktx2",
+     "bytes": 7641709,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "968ea394fdd127f8950b4803fb38fa76b886f3f1bca27bc1770e3b7c11999771"
+    },
+    "8K": {
+     "key": "textures/callisto.8K.ktx2",
+     "bytes": 25414888,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "f3e72c554f5a1ca867f6de6748b2c4831bf7110a95f8dc724367517ff931858a"
+    }
+   }
+  },
+  {
+   "id": "callisto_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/callisto_bright.FHD.ktx2",
+     "bytes": 2017930,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0c24b2af73dba9eddc1a3f525b52ae33703f078ae7f55539822327bc6b1e30f5"
+    },
+    "QHD": {
+     "key": "textures/callisto_bright.QHD.ktx2",
+     "bytes": 3523748,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "1dd07377d3f932815af57bb4d401f892abf3a48b0a7d2da9cfdd65c40fd53bcd"
+    },
+    "4K": {
+     "key": "textures/callisto_bright.4K.ktx2",
+     "bytes": 8550891,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "c482a366ffb6ea2827cc052cea8d79594ebd2b9ab4f1e42225aa1ea00d25966a"
+    },
+    "8K": {
+     "key": "textures/callisto_bright.8K.ktx2",
+     "bytes": 29000765,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "27f46b924ec1a03ee367376aacd2d649cfd029e315b7328fe72a2e8de8cd3b32"
+    }
+   }
+  },
+  {
+   "id": "ceres",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/ceres.FHD.ktx2",
+     "bytes": 1950916,
+     "width": 1920,
+     "height": 959,
+     "sha256": "c152a1eaddc2c75cf1f069e7e17752c5f66fd409d69edc683fd97616050b5f50"
+    },
+    "QHD": {
+     "key": "textures/ceres.QHD.ktx2",
+     "bytes": 3390806,
+     "width": 2560,
+     "height": 1278,
+     "sha256": "52dd7d5b84fc238709795abf54064eac1a501fb7a041f388d5220171b3c1e72d"
+    },
+    "4K": {
+     "key": "textures/ceres.4K.ktx2",
+     "bytes": 8253614,
+     "width": 4096,
+     "height": 2045,
+     "sha256": "300b4bd3b46fdb636b3fc6dcee9e524f69f410666efeb3fb71b200cbb1d4541f"
+    },
+    "8K": {
+     "key": "textures/ceres.8K.ktx2",
+     "bytes": 28562997,
+     "width": 8192,
+     "height": 4090,
+     "sha256": "b843e40fc65ea2edfa6bdab93594ab22945f65aaf40bb44eb6869d306b9f1d2c"
+    }
+   }
+  },
+  {
+   "id": "ceres_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/ceres_bright.FHD.ktx2",
+     "bytes": 1975636,
+     "width": 1920,
+     "height": 960,
+     "sha256": "8c4692ac026a482a295a9470d21880f80428254f8d737a4e0bfe57bf12017bc6"
+    },
+    "QHD": {
+     "key": "textures/ceres_bright.QHD.ktx2",
+     "bytes": 3449894,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "6787507f412f105906d3244ccd6f1c3dc1808a2c68c8f3d83ab206f10c85444a"
+    },
+    "4K": {
+     "key": "textures/ceres_bright.4K.ktx2",
+     "bytes": 8438547,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "ff016f4c806be4800ad96d04ccdfbf6e7233580ec7875f7c39f0abfaf41c48ce"
+    },
+    "8K": {
+     "key": "textures/ceres_bright.8K.ktx2",
+     "bytes": 29472891,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "265ee608b63b2c5cf3922bb4ccb7be43ee5e66c4ae17405d22e0fe56f077ae95"
+    }
+   }
+  },
+  {
+   "id": "deimos",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/deimos.FHD.ktx2",
+     "bytes": 1838347,
+     "width": 1920,
+     "height": 960,
+     "sha256": "f6431ed170ef99198d6493563b19ea3933080b8f25b5158fc83f3335e6ec453c"
+    },
+    "QHD": {
+     "key": "textures/deimos.QHD.ktx2",
+     "bytes": 3213374,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "0538cab55626cd2fa28813c221ce85e240083701feeda316bd0e8c7b8214683d"
+    },
+    "4K": {
+     "key": "textures/deimos.4K.ktx2",
+     "bytes": 7738319,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "b5fa7a045d79b5bd13957f4acee30769016f448448b4b05b021dd28bbc7bcfc8"
+    },
+    "8K": {
+     "key": "textures/deimos.8K.ktx2",
+     "bytes": 28334801,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "8be6635d22e13b34923c0807fecc3619fdc2bff6db433a305f1cb162275232ea"
+    }
+   }
+  },
+  {
+   "id": "deimos_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/deimos_bright.FHD.ktx2",
+     "bytes": 1827859,
+     "width": 1920,
+     "height": 960,
+     "sha256": "8f52e44b81d11c8cb6b7ef60104ae9b0c7be2c2af96752ca702358c393e0be2e"
+    },
+    "QHD": {
+     "key": "textures/deimos_bright.QHD.ktx2",
+     "bytes": 3211253,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "c2e9f6136ef3bd815f1afea175be7a3e618c87745c94927816c659d039d87415"
+    },
+    "4K": {
+     "key": "textures/deimos_bright.4K.ktx2",
+     "bytes": 7952103,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "da0b814601ba4efce65b545d5830bc008876fbdae54d4c8bcb25b132561c5714"
+    },
+    "8K": {
+     "key": "textures/deimos_bright.8K.ktx2",
+     "bytes": 30048298,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "f59b9878d895a40d49bf2ec5ee3b6d67432b40ebfcd973c792fb25863064550c"
+    }
+   }
+  },
+  {
+   "id": "dione",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/dione.FHD.ktx2",
+     "bytes": 2357360,
+     "width": 1920,
+     "height": 960,
+     "sha256": "3012bde3eb43803b9a420c90c0267e5deae6de8c232fab7b6b08fbc203fa7c4a"
+    },
+    "QHD": {
+     "key": "textures/dione.QHD.ktx2",
+     "bytes": 4167782,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "5c593ca01aa79fab7e5ebc5157ee7aaa0f33cc8a68185063be1f0c636e963e43"
+    },
+    "4K": {
+     "key": "textures/dione.4K.ktx2",
+     "bytes": 10490533,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "38b5f0e1b4958996530f8191e4817b7f45c12adab3b0372fc295c02a7019d5a2"
+    },
+    "8K": {
+     "key": "textures/dione.8K.ktx2",
+     "bytes": 40015206,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "706b520d9c12eb19b40160edac07f1f644f35e96d278943253942ce5b4f6ef6d"
+    }
+   }
+  },
+  {
+   "id": "dione_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/dione_bright.FHD.ktx2",
+     "bytes": 2361288,
+     "width": 1920,
+     "height": 960,
+     "sha256": "2ab5b881ec569ae3769fc256f76616daf128bd924935ca28f1c235423e28f288"
+    },
+    "QHD": {
+     "key": "textures/dione_bright.QHD.ktx2",
+     "bytes": 4182632,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "12fb61319da1159f571075bdf6b1e6ab1d7395d732ff303f2ecb38aeded81f28"
+    },
+    "4K": {
+     "key": "textures/dione_bright.4K.ktx2",
+     "bytes": 10580455,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "2791329dfd996d9e9327767d1e81e44895d100e10c61980d8660765441a1d0f1"
+    },
+    "8K": {
+     "key": "textures/dione_bright.8K.ktx2",
+     "bytes": 40748032,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "50d87cf737273f42d77ee693b4ef08913cd115fdd01c5fcddf6d8d4866859ea9"
+    }
+   }
+  },
+  {
+   "id": "earth_clouds",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_clouds.FHD.ktx2",
+     "bytes": 1959364,
+     "width": 1920,
+     "height": 960,
+     "sha256": "d37a8b7d00615dbb6125d1f4461b38f45834990862a8a4a33d73b39a0a1cdc69"
+    },
+    "QHD": {
+     "key": "textures/earth_clouds.QHD.ktx2",
+     "bytes": 3431046,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "f7dd03386d0e12ac62e97b44bf55d62e33c907bf7679d3b145a6d36b5d94da8d"
+    },
+    "4K": {
+     "key": "textures/earth_clouds.4K.ktx2",
+     "bytes": 8565190,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "483075c625a1897f96954aa56e86e43b96745fda1e3de0197ed363da32fe13e6"
+    },
+    "8K": {
+     "key": "textures/earth_clouds.8K.ktx2",
+     "bytes": 32274206,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "9c47d5a7de4b243ca7c741c6a47800fdab98e30489a1a88d3bdfcb55b6243e84"
+    }
+   }
+  },
+  {
+   "id": "earth_clouds_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_clouds_bright.FHD.ktx2",
+     "bytes": 1952747,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0f199b670091b158c4479b3f4a1a8dd5290b68f9cff8462b5bd40a9d387c2070"
+    },
+    "QHD": {
+     "key": "textures/earth_clouds_bright.QHD.ktx2",
+     "bytes": 3402132,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "82640557007b73e329ffe90ac4d375b1b32d25f68f55502f8205d20129b7b50e"
+    },
+    "4K": {
+     "key": "textures/earth_clouds_bright.4K.ktx2",
+     "bytes": 8424767,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "3552d141e445d476458bb47ab725fd31c2587dde709b1edc19bfe2cdc046e70c"
+    },
+    "8K": {
+     "key": "textures/earth_clouds_bright.8K.ktx2",
+     "bytes": 32357981,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "c4efa4386247aa1fad8f2b9e5eb69521ff81ef6f58f286096f685f70caa98c93"
+    }
+   }
+  },
+  {
+   "id": "earth_day",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_day.FHD.ktx2",
+     "bytes": 1097095,
+     "width": 1920,
+     "height": 960,
+     "sha256": "579c326b4d8296db1795151b727cdaa8f8c270cdb924b8aa5f0ab39fd2c576fa"
+    },
+    "QHD": {
+     "key": "textures/earth_day.QHD.ktx2",
+     "bytes": 1878879,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "5b4fcf6204e82fd51848d09aa0479f2ede3dc5794416ce2db8b4739667ddf40d"
+    },
+    "4K": {
+     "key": "textures/earth_day.4K.ktx2",
+     "bytes": 4401265,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "225c842f2fde9bd1545bdb2d9444d8ee0f757e1150eaf4730bbc17fc4088fe4e"
+    },
+    "8K": {
+     "key": "textures/earth_day.8K.ktx2",
+     "bytes": 16278713,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "9c20689c4b9dc134ebfb097ba3adb6fa99d952749e624aba1a84e1f537a3e4b9"
+    }
+   }
+  },
+  {
+   "id": "earth_day_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_day_bright.FHD.ktx2",
+     "bytes": 822626,
+     "width": 1920,
+     "height": 960,
+     "sha256": "5309372dd81252d1f965408943be1aea3936c3641a15d5ee263363eb0603a831"
+    },
+    "QHD": {
+     "key": "textures/earth_day_bright.QHD.ktx2",
+     "bytes": 1384152,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "302177523f1a68186f2bdd52ba8f9f161c523c4c9dff5b13861d8ad6e9cf12c9"
+    },
+    "4K": {
+     "key": "textures/earth_day_bright.4K.ktx2",
+     "bytes": 3236411,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "9ef5b446938f347566c79d6620a4c5a86bdd2ce71d9de68a2c31da0391b680b6"
+    },
+    "8K": {
+     "key": "textures/earth_day_bright.8K.ktx2",
+     "bytes": 12243982,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "86f4ecbc023e168a794f675a6b21c242ac56207f67626c60aa0149d3b3635dca"
+    }
+   }
+  },
+  {
+   "id": "earth_night",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_night.FHD.ktx2",
+     "bytes": 690441,
+     "width": 1920,
+     "height": 960,
+     "sha256": "43af064b78484ece6c51ce6be0a462570800447dabfca4c6cbf36bc839af8062"
+    },
+    "QHD": {
+     "key": "textures/earth_night.QHD.ktx2",
+     "bytes": 1149284,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "bec75481a0bfe5a85f00ed0b8f6e35e77ee013ad17b3a64a8fde766279871637"
+    },
+    "4K": {
+     "key": "textures/earth_night.4K.ktx2",
+     "bytes": 2282373,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "6eb51d45f4a3a746c06318ad163c68aaa0ad7ee64c5255dd0772ba63b40a52a4"
+    },
+    "8K": {
+     "key": "textures/earth_night.8K.ktx2",
+     "bytes": 7634003,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "34c63d5ae438c02370bee23af7b8d32e505e49d96b29b55d08847d6b4624c228"
+    }
+   }
+  },
+  {
+   "id": "earth_night_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_night_bright.FHD.ktx2",
+     "bytes": 1256003,
+     "width": 1920,
+     "height": 960,
+     "sha256": "65a368d933ffeff03c3a15be87306ec77fb5aec1bd30191ac0d6148af51cca70"
+    },
+    "QHD": {
+     "key": "textures/earth_night_bright.QHD.ktx2",
+     "bytes": 1845132,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "35a2633ec5146f1a1068180eb44b15dcfac4d0f674e69496445428050f94fd8a"
+    },
+    "4K": {
+     "key": "textures/earth_night_bright.4K.ktx2",
+     "bytes": 2838503,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "95988043618402434315af140030fd84d37fe1b2751d6641c1f22e5ab6ef7301"
+    },
+    "8K": {
+     "key": "textures/earth_night_bright.8K.ktx2",
+     "bytes": 10805480,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "b25884dbf6852509706998c10041406d5fde6ffef56ac0a5ac2357bfdc95a689"
+    }
+   }
+  },
+  {
+   "id": "earth_normal",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/earth_normal.FHD.ktx2",
+     "bytes": 1633204,
+     "width": 1920,
+     "height": 960,
+     "sha256": "f428ff61091fce02c64a615febb8d75c448d5dbda0293897f10094259641da89"
+    },
+    "QHD": {
+     "key": "textures/earth_normal.QHD.ktx2",
+     "bytes": 2714837,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "b0aac7cbba1640dde38daaed6b33053dd30fae8715be8dda48fadf66f4a173ad"
+    },
+    "4K": {
+     "key": "textures/earth_normal.4K.ktx2",
+     "bytes": 5904635,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "c51b1abbcb1c00c18f30b1ac73fdc130738b745c32ff9f88abe6653c39901cf8"
+    },
+    "8K": {
+     "key": "textures/earth_normal.8K.ktx2",
+     "bytes": 20629393,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "3afcedb464ea3c03016ecb642514b0e87296e5a8a91e6861d5f34a0cffd96022"
+    }
+   }
+  },
+  {
+   "id": "enceladus",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/enceladus.FHD.ktx2",
+     "bytes": 2368060,
+     "width": 1920,
+     "height": 960,
+     "sha256": "52154dc299559ccc0dbd2e96862692a3b2d8d14e75f3362a3918d2c0df5a3e7c"
+    },
+    "QHD": {
+     "key": "textures/enceladus.QHD.ktx2",
+     "bytes": 4196754,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "3a64f481b0e6c88210fd93e42c170a8c4e4473d76ac11909768ef8e3bfd48f5a"
+    },
+    "4K": {
+     "key": "textures/enceladus.4K.ktx2",
+     "bytes": 10615417,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "d99bc6174a8d716fda2f2140d9de839bc2e84349815afd63a44a32851133d141"
+    },
+    "8K": {
+     "key": "textures/enceladus.8K.ktx2",
+     "bytes": 40975697,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "d110baf03336566f122a14faed67f40cd6d7b8c1c1f87f2d6b6da5849f6cd5a7"
+    }
+   }
+  },
+  {
+   "id": "enceladus_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/enceladus_bright.FHD.ktx2",
+     "bytes": 2370837,
+     "width": 1920,
+     "height": 960,
+     "sha256": "3001f4cfd16fb46e8f3916d9111f6e54e3795464987119dab0c7cb8b620e1d9d"
+    },
+    "QHD": {
+     "key": "textures/enceladus_bright.QHD.ktx2",
+     "bytes": 4205361,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "8a3d70f6f43f0b98f40f5cbc845d5c7e733315f017ed1d5e5a79b9605af8be4b"
+    },
+    "4K": {
+     "key": "textures/enceladus_bright.4K.ktx2",
+     "bytes": 10675413,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "ebe06dfbdfc9ffc23051e3406ab5a0491903a6dab7cd8aa9fc5cc0b45ece48c9"
+    },
+    "8K": {
+     "key": "textures/enceladus_bright.8K.ktx2",
+     "bytes": 41474335,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "21ef9b58ecbb3e8fad87bc2ad21db39a34f34b3f8d1b05cc5154218d7127a55c"
+    }
+   }
+  },
+  {
+   "id": "europa",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/europa.FHD.ktx2",
+     "bytes": 1738456,
+     "width": 1920,
+     "height": 960,
+     "sha256": "046edba8d95d3c050f8d4e93af43ccea0d99ce67cad4dd254a1fa16ff086bd9e"
+    },
+    "QHD": {
+     "key": "textures/europa.QHD.ktx2",
+     "bytes": 2911553,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "2205dfcf0ecc33b4a3c4a0df5b0e5909eef0e1652609690687669d9aaed91017"
+    },
+    "4K": {
+     "key": "textures/europa.4K.ktx2",
+     "bytes": 6305427,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "c9712c0b7c1b8690182db59ef6088fb0f44eeed4a3e368bd0f3f56dd3cf17fb3"
+    },
+    "8K": {
+     "key": "textures/europa.8K.ktx2",
+     "bytes": 18777281,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "17655862282fe1695ebf6a3258f9fb3b3a2afde05abddf739928d13ec905db22"
+    }
+   }
+  },
+  {
+   "id": "europa_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/europa_bright.FHD.ktx2",
+     "bytes": 1965678,
+     "width": 1920,
+     "height": 960,
+     "sha256": "056d86086cf8308893fc36040418229ec654e713b476c7f3898ecf2941609044"
+    },
+    "QHD": {
+     "key": "textures/europa_bright.QHD.ktx2",
+     "bytes": 3408391,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "4e3d98bed3bb7647fc5412460a2d1f80a428dd5546a963c2b57056295d7384b3"
+    },
+    "4K": {
+     "key": "textures/europa_bright.4K.ktx2",
+     "bytes": 8072247,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "b6ba20834a031a01068909dd603637e187c6f929aef33d77d73231f30f2c9782"
+    },
+    "8K": {
+     "key": "textures/europa_bright.8K.ktx2",
+     "bytes": 27511163,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "645579f1eb9e861bedb73ee911975f3d22e4ee288ded055c3842fe40eb96a834"
+    }
+   }
+  },
+  {
+   "id": "ganymede",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/ganymede.FHD.ktx2",
+     "bytes": 1810978,
+     "width": 1920,
+     "height": 960,
+     "sha256": "77b9eddc3eae448f5bb44f5fb9c0e92ab99656bd9ea558af9d9db31dbfbef28e"
+    },
+    "QHD": {
+     "key": "textures/ganymede.QHD.ktx2",
+     "bytes": 3120085,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "24f3e7196aaa3d6b858ccd335fd1e887d020653673d86b8208e8480ac2f73237"
+    },
+    "4K": {
+     "key": "textures/ganymede.4K.ktx2",
+     "bytes": 7300013,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "9387129ff610e236dd307da2bfd04f57552ffbeae24a6250a36a41e65082ce55"
+    },
+    "8K": {
+     "key": "textures/ganymede.8K.ktx2",
+     "bytes": 23184572,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "8b6e8bb81e30d7f2789e02e0d3c91eac1955739f30d5bf8bf9c1c3641a0e08f2"
+    }
+   }
+  },
+  {
+   "id": "ganymede_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/ganymede_bright.FHD.ktx2",
+     "bytes": 2194553,
+     "width": 1920,
+     "height": 960,
+     "sha256": "5f88039b31a9c665ee3fe2e873c30c3f1d675deb995dc387ff1cbe449a552c88"
+    },
+    "QHD": {
+     "key": "textures/ganymede_bright.QHD.ktx2",
+     "bytes": 3835199,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "a7c715fb9ed94bdc403ded1c61198e9e5b952997fc10dfd946e68ce6efed2011"
+    },
+    "4K": {
+     "key": "textures/ganymede_bright.4K.ktx2",
+     "bytes": 9342665,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "784557b666dc4a7c16a9723a97033943e070420b9d2ef839490f1b2a373e18dd"
+    },
+    "8K": {
+     "key": "textures/ganymede_bright.8K.ktx2",
+     "bytes": 32871455,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "1f05874ae7a361c5d944ae7765e9f391fac10aba7e7862ec1b56c23c1bceb240"
+    }
+   }
+  },
+  {
+   "id": "iapetus",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/iapetus.FHD.ktx2",
+     "bytes": 2243462,
+     "width": 1920,
+     "height": 960,
+     "sha256": "a74474a045563505e87b52dc018ab4f491b6abbc83ea65feb4ef06a42c818ddf"
+    },
+    "QHD": {
+     "key": "textures/iapetus.QHD.ktx2",
+     "bytes": 3943386,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "fe4a85b26e59539795bb55d4efdf96da8b5a7ceeb4fe8d56d81f2e763f51e7db"
+    },
+    "4K": {
+     "key": "textures/iapetus.4K.ktx2",
+     "bytes": 9459735,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "179f132c678bf3dfb0df7f31b35e29a220370bb1a4785aa6d7ce39cddec6d49e"
+    },
+    "8K": {
+     "key": "textures/iapetus.8K.ktx2",
+     "bytes": 34764118,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "94d2109480dc425ac6a28c963b1c6adabfd035a985a837287e16f9466ea7bbf7"
+    }
+   }
+  },
+  {
+   "id": "iapetus_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/iapetus_bright.FHD.ktx2",
+     "bytes": 2279438,
+     "width": 1920,
+     "height": 960,
+     "sha256": "7bcdf25f2dced84ef1c420696d4e5792235fe6203372231f133dabe2a079ce65"
+    },
+    "QHD": {
+     "key": "textures/iapetus_bright.QHD.ktx2",
+     "bytes": 4015179,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "4f2a97b11d1a6a5b145ec1f588c30cee517cfe184b718a75f9d91577f4148a32"
+    },
+    "4K": {
+     "key": "textures/iapetus_bright.4K.ktx2",
+     "bytes": 9802743,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "93ed3c8d5835412d3fbab48dfdd1afbe66cd2ed1bce49a2e4d97b961861dca9e"
+    },
+    "8K": {
+     "key": "textures/iapetus_bright.8K.ktx2",
+     "bytes": 36839852,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "68d730da99339f4393a95ecdfbc43fbf0d765d3ad077e093350568c448325b8b"
+    }
+   }
+  },
+  {
+   "id": "intergalactic-bg",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/intergalactic-bg.FHD.ktx2",
+     "bytes": 1204651,
+     "width": 1920,
+     "height": 823,
+     "sha256": "3cd1b06e6f4d427fd6a57a2cec6bf4b97d02251eb413d9ff5e0d0f1abd02fce9"
+    },
+    "QHD": {
+     "key": "textures/intergalactic-bg.QHD.ktx2",
+     "bytes": 1902875,
+     "width": 2560,
+     "height": 1097,
+     "sha256": "cf9f31eb1af66ec233811cc0a253b7a05fd65ec1cc8798902c6860d555a98777"
+    },
+    "4K": {
+     "key": "textures/intergalactic-bg.4K.ktx2",
+     "bytes": 3927025,
+     "width": 4096,
+     "height": 1755,
+     "sha256": "cdeaaaaa75181c0b29e349464a9a3e9dd838d976534afe929d8c022ecaf5c821"
+    },
+    "8K": {
+     "key": "textures/intergalactic-bg.8K.ktx2",
+     "bytes": 10523220,
+     "width": 8192,
+     "height": 3511,
+     "sha256": "900c335c0540a162f80d6ff4aea96232fc5bb6cd87a16a07f1a9b6b776570b92"
+    }
+   }
+  },
+  {
+   "id": "io",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/io.FHD.ktx2",
+     "bytes": 2294741,
+     "width": 1920,
+     "height": 960,
+     "sha256": "8fe7857ce9ff8b47d3dc5f6ecb4cf5cbd986f37399179d761e434d7148655840"
+    },
+    "QHD": {
+     "key": "textures/io.QHD.ktx2",
+     "bytes": 4014357,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "6a1605d3ea1352e8613488d8fd7db9b35b297d3f4ff0915e6912b3e93174b2cf"
+    },
+    "4K": {
+     "key": "textures/io.4K.ktx2",
+     "bytes": 9769253,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "d4c9216fa61e8dd9c4d6810869b0804960ad1e74dde386ba955c432beb857759"
+    },
+    "8K": {
+     "key": "textures/io.8K.ktx2",
+     "bytes": 34791722,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "67cda44f012cb770e02aebb4e9ad6c0683fe610230d1028db1e1d09c57496de5"
+    }
+   }
+  },
+  {
+   "id": "io_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/io_bright.FHD.ktx2",
+     "bytes": 2317172,
+     "width": 1920,
+     "height": 960,
+     "sha256": "bb5926fe8815253f198dd15b11c2224988c2ea4cccb927a701879bd5af4f72e8"
+    },
+    "QHD": {
+     "key": "textures/io_bright.QHD.ktx2",
+     "bytes": 4067226,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "41af61ec054b2d178217b6c737ee233945ef3cff0b3b9f92ce5d5e1161bf5b10"
+    },
+    "4K": {
+     "key": "textures/io_bright.4K.ktx2",
+     "bytes": 10018581,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "3248258f04e028483474c68c240d2ebbb2718048b4c1ddd121c547dadc7f427a"
+    },
+    "8K": {
+     "key": "textures/io_bright.8K.ktx2",
+     "bytes": 36453731,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "10e4c1174720bb5bd39baaafe544115feca7293cd7572282656b56b1cea0e981"
+    }
+   }
+  },
+  {
+   "id": "jupiter",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/jupiter.FHD.ktx2",
+     "bytes": 2218091,
+     "width": 1920,
+     "height": 960,
+     "sha256": "96a9bfd6082888a4e67f1d4e7dfbe9a4ed25cc6574bc8c1a8fc4d08c96bf7d37"
+    },
+    "QHD": {
+     "key": "textures/jupiter.QHD.ktx2",
+     "bytes": 3915655,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "4f5e272c4fb87a7606c4822c29fba07093625d84cd91b5cf7b3482b1c9fb9e20"
+    },
+    "4K": {
+     "key": "textures/jupiter.4K.ktx2",
+     "bytes": 9764430,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "e6df80bc9f1bc799018ba04cf5e2f1062890b14b3ac93f4135a664e62570f0ee"
+    },
+    "8K": {
+     "key": "textures/jupiter.8K.ktx2",
+     "bytes": 36356725,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "d98bef327b192628e114e0d27a85a037e6fa3471d7d274efe4a5497893e994da"
+    }
+   }
+  },
+  {
+   "id": "jupiter_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/jupiter_bright.FHD.ktx2",
+     "bytes": 1911766,
+     "width": 1920,
+     "height": 960,
+     "sha256": "a6b3e4bd107df2bf6084cadab622cef57caa3f8b49bc97e76e02ff9e2b759676"
+    },
+    "QHD": {
+     "key": "textures/jupiter_bright.QHD.ktx2",
+     "bytes": 3351323,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "60a9b8ceaab9d0fd86570f403b80daebde39e4447a7fa267c40538c59f2b3a56"
+    },
+    "4K": {
+     "key": "textures/jupiter_bright.4K.ktx2",
+     "bytes": 8196909,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "4e5760846295c574764a3606732227735b3f539cac6c0b2cde2510580beb936a"
+    },
+    "8K": {
+     "key": "textures/jupiter_bright.8K.ktx2",
+     "bytes": 31603760,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "03442682c350eb045db00d04cac21c0cd775c98139ffa99ccdaf3b0b2cbf5f5a"
+    }
+   }
+  },
+  {
+   "id": "mars",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mars.FHD.ktx2",
+     "bytes": 2276176,
+     "width": 1920,
+     "height": 960,
+     "sha256": "b16ced2d46d174e40b07e0bdd1d103af384a5fe6724d641c17452cb54bf5f5ca"
+    },
+    "QHD": {
+     "key": "textures/mars.QHD.ktx2",
+     "bytes": 4022840,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "38fdb1357c4dcdc598cf47a62d0ec7eb598d5caa2664d9f9668809271869d333"
+    },
+    "4K": {
+     "key": "textures/mars.4K.ktx2",
+     "bytes": 10090338,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "a61edbbe415d29dbfa53b3fddf55b1b2d50c5db738e256dba365c7bdf7909280"
+    },
+    "8K": {
+     "key": "textures/mars.8K.ktx2",
+     "bytes": 38089291,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "000be85711a88f48734efb22ed56b68de4b951c98472121aadeb90733f4fc132"
+    }
+   }
+  },
+  {
+   "id": "mars_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mars_bright.FHD.ktx2",
+     "bytes": 2104244,
+     "width": 1920,
+     "height": 960,
+     "sha256": "19a72e4be6905a4e2630cb241dc214621171dc979f0733332f4dc50cb62e29b1"
+    },
+    "QHD": {
+     "key": "textures/mars_bright.QHD.ktx2",
+     "bytes": 3713554,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "4c05441e1e986661d6331c9ed26004aea5a460ea5b477875701b33edd310cc5a"
+    },
+    "4K": {
+     "key": "textures/mars_bright.4K.ktx2",
+     "bytes": 9364676,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "d818e28f3f9058ec7adae266cbf8691a000b6543925dd6435d0ac7340ca3eff3"
+    },
+    "8K": {
+     "key": "textures/mars_bright.8K.ktx2",
+     "bytes": 36129723,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "2b83b31ccac2aa3a4bb63c679ebe0f506d0dd1a8986b5bedf712824308149b96"
+    }
+   }
+  },
+  {
+   "id": "mercury",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mercury.FHD.ktx2",
+     "bytes": 2088808,
+     "width": 1920,
+     "height": 960,
+     "sha256": "dff5810d639bf8ef39b2cab2e8fb53bce017a50675b0fd655d38d3f9d952254e"
+    },
+    "QHD": {
+     "key": "textures/mercury.QHD.ktx2",
+     "bytes": 3698267,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "e1f2a797c80202020081af243f4c7c52c96163be6e68f19661c1ea5dc692e61a"
+    },
+    "4K": {
+     "key": "textures/mercury.4K.ktx2",
+     "bytes": 9357616,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "dc2df14a938d16eeeb32540f757a1cfac1bcb338511e1fb313f46bb9fe702381"
+    },
+    "8K": {
+     "key": "textures/mercury.8K.ktx2",
+     "bytes": 36359950,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "dd4ae059e6f47a601a730aeac9b15301e6ccc92de394650b9c655405f3c4d496"
+    }
+   }
+  },
+  {
+   "id": "mercury_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mercury_bright.FHD.ktx2",
+     "bytes": 2329176,
+     "width": 1920,
+     "height": 960,
+     "sha256": "85308cf736a36062d70da55daae2f87c35d04d1344306a5b8bee60c473409083"
+    },
+    "QHD": {
+     "key": "textures/mercury_bright.QHD.ktx2",
+     "bytes": 4125914,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "950ef1474335b437c6c8c27eb12393f9af6650b7e5204fb507dffa72a979ec87"
+    },
+    "4K": {
+     "key": "textures/mercury_bright.4K.ktx2",
+     "bytes": 10487280,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "8317257b4456142e03fd6e8bebf10ba31e0a97ca31cc2c7999d9c82b9955fff7"
+    },
+    "8K": {
+     "key": "textures/mercury_bright.8K.ktx2",
+     "bytes": 41167464,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "f899f073a5b4e3a9f3342846c1e3c088d2befcab279be6577ddeb4e04c930f38"
+    }
+   }
+  },
+  {
+   "id": "mimas",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mimas.FHD.ktx2",
+     "bytes": 2013879,
+     "width": 1920,
+     "height": 960,
+     "sha256": "7a85a9714c881c0d5e128af5f742f91e385c4100066530a91f1a8188b1485161"
+    },
+    "QHD": {
+     "key": "textures/mimas.QHD.ktx2",
+     "bytes": 3502491,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "3ef507dd2922a2abd5847e52d87a68caa8b3eb0eed8964a8732152dbbde46a78"
+    },
+    "4K": {
+     "key": "textures/mimas.4K.ktx2",
+     "bytes": 8455870,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "a019ff9f8e45bc455d54a3cac05d473a519ebd977b3b303970bb815f70d273d8"
+    },
+    "8K": {
+     "key": "textures/mimas.8K.ktx2",
+     "bytes": 29457553,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "ba1bcedb8e1d43b7f9d4be849967fc5911004d5fb5d13ad7c7bd8979187571f0"
+    }
+   }
+  },
+  {
+   "id": "mimas_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/mimas_bright.FHD.ktx2",
+     "bytes": 2011117,
+     "width": 1920,
+     "height": 960,
+     "sha256": "dffc2cfe172126d53a4433e140f33d50c90bde1294bdb06546091b7fb09d3863"
+    },
+    "QHD": {
+     "key": "textures/mimas_bright.QHD.ktx2",
+     "bytes": 3505258,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "e705059915171d9c2962b653f59ff20e45068dcd17129a08a1c2d68b77a49e39"
+    },
+    "4K": {
+     "key": "textures/mimas_bright.4K.ktx2",
+     "bytes": 8577153,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "f1097fbcd588440d9150ff5e895f86ec9c456e131dbf5ad4b8662d22ec312c91"
+    },
+    "8K": {
+     "key": "textures/mimas_bright.8K.ktx2",
+     "bytes": 30498218,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "6a7c50e619d0ce26284b1d3eaaf204a87789c52d77564a34ab121e67e15ffa38"
+    }
+   }
+  },
+  {
+   "id": "moon",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/moon.FHD.ktx2",
+     "bytes": 2334883,
+     "width": 1920,
+     "height": 960,
+     "sha256": "5d3c5499fe472608ef5ad0cc73f2d1d7fb26204cc5c810ba8e2bfd6a36949efa"
+    },
+    "QHD": {
+     "key": "textures/moon.QHD.ktx2",
+     "bytes": 4134810,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "3b363e61037a097ccc04fb7e7e446570cef46c5274d99ad412d029b390eae640"
+    },
+    "4K": {
+     "key": "textures/moon.4K.ktx2",
+     "bytes": 10498548,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "8f78a80268d2755bf6b99877a4af302934c04981aa86bcf36ebcd082fa50f577"
+    },
+    "8K": {
+     "key": "textures/moon.8K.ktx2",
+     "bytes": 40691112,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "e227b7523e7e1132125207bb4aa840868065d67d892dd3adee72ec61e6e18e34"
+    }
+   }
+  },
+  {
+   "id": "moon_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/moon_bright.FHD.ktx2",
+     "bytes": 2267117,
+     "width": 1920,
+     "height": 960,
+     "sha256": "f0d883c02ab92bb4f4c20f72510a8f80a3d3ec1d02e0e9ad9176d0cbe1d6b7a5"
+    },
+    "QHD": {
+     "key": "textures/moon_bright.QHD.ktx2",
+     "bytes": 4003685,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "672b3e10bfa346705f48adb859a79a0582fab331cba058bee1fa17677f850348"
+    },
+    "4K": {
+     "key": "textures/moon_bright.4K.ktx2",
+     "bytes": 10054613,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "2f1268cbb4ea5334b049277ebabea9b132e915ec561a9cce8ef4869e4b370f91"
+    },
+    "8K": {
+     "key": "textures/moon_bright.8K.ktx2",
+     "bytes": 39242129,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "8edb67d99915d565e6ae2475a217814e275959d229fc39fc6cfc67762d49e0d8"
+    }
+   }
+  },
+  {
+   "id": "neptune",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/neptune.FHD.ktx2",
+     "bytes": 1418357,
+     "width": 1920,
+     "height": 960,
+     "sha256": "a3881c17be3db607ece8a6cf1f8b860558f754e86029e1eb20151e3318a19b63"
+    },
+    "QHD": {
+     "key": "textures/neptune.QHD.ktx2",
+     "bytes": 2234203,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "b90da0ecebddd3a4f3346dfeb160702bacc164815bb2367ce9bf0396e461fd86"
+    },
+    "4K": {
+     "key": "textures/neptune.4K.ktx2",
+     "bytes": 3977641,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "abc179f3880a607911ce14f9e8b1d2799c8c34814fe5510394ff622c7542a381"
+    },
+    "8K": {
+     "key": "textures/neptune.8K.ktx2",
+     "bytes": 11628190,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "5866d71984014c70e4d1c6d6b894377eb13034424c594eb0546b859f6dcef460"
+    }
+   }
+  },
+  {
+   "id": "neptune_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/neptune_bright.FHD.ktx2",
+     "bytes": 1441508,
+     "width": 1920,
+     "height": 960,
+     "sha256": "cefd074cb525d2fab62220d68cbd347344d253f3bd197330c082b33b1e617199"
+    },
+    "QHD": {
+     "key": "textures/neptune_bright.QHD.ktx2",
+     "bytes": 2307068,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "1e19e810ad0a4596deca19c5d5380fdfb9e03007fba81e38a85ae7492d8427a0"
+    },
+    "4K": {
+     "key": "textures/neptune_bright.4K.ktx2",
+     "bytes": 3869935,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "34d7e2faad2bd65f83d8003b7ef0b976df3eb958b8728fbdbb15b1609f4177db"
+    },
+    "8K": {
+     "key": "textures/neptune_bright.8K.ktx2",
+     "bytes": 10115292,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "9bd9a871b7b758cc3538606953d9d7fcc9df6e4ae75bb3f101b87ff4dfda0883"
+    }
+   }
+  },
+  {
+   "id": "phobos",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/phobos.FHD.ktx2",
+     "bytes": 1960806,
+     "width": 1920,
+     "height": 960,
+     "sha256": "53ce6c2ee7d143dda3b42bcfaf233f1968d534aa6e3328f9ecff118df589c22d"
+    },
+    "QHD": {
+     "key": "textures/phobos.QHD.ktx2",
+     "bytes": 3434225,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "d47704a1da5ebc57b76c44ed665acc2b4766dbbf1c6758d1e25e17d1ace45153"
+    },
+    "4K": {
+     "key": "textures/phobos.4K.ktx2",
+     "bytes": 8542851,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "124479ce9db008973e12a3698be54afa49918355ab968034bc8f65232fbb15a9"
+    },
+    "8K": {
+     "key": "textures/phobos.8K.ktx2",
+     "bytes": 31362382,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "b5a6c662d7ed34c2954647bf98feeb3b311fa7ce623d0386945849fdd936c3c1"
+    }
+   }
+  },
+  {
+   "id": "phobos_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/phobos_bright.FHD.ktx2",
+     "bytes": 2079760,
+     "width": 1920,
+     "height": 960,
+     "sha256": "6aba547349e8f25f736c1eace672c9a37162f83acae8c317c11a888788d3d4f8"
+    },
+    "QHD": {
+     "key": "textures/phobos_bright.QHD.ktx2",
+     "bytes": 3663398,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "0da8e2d817c26397bd7c0f025454dbfce48fefaf51f4511b95f753f6b5da40a6"
+    },
+    "4K": {
+     "key": "textures/phobos_bright.4K.ktx2",
+     "bytes": 9039327,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "6d71bac086bf325a70d052596c5e7e96f2bdcbf2eb3491ff7288c8d504900068"
+    },
+    "8K": {
+     "key": "textures/phobos_bright.8K.ktx2",
+     "bytes": 34894041,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "894bf72eedc6a556d26b56d642fc009a0c66850837104766768e65108c9d7adb"
+    }
+   }
+  },
+  {
+   "id": "pluto",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/pluto.FHD.ktx2",
+     "bytes": 1613393,
+     "width": 1920,
+     "height": 960,
+     "sha256": "123b23f71ae93a33e1cac71539a0dbbc0bf3845cd3227749e2484b656d2bf187"
+    },
+    "QHD": {
+     "key": "textures/pluto.QHD.ktx2",
+     "bytes": 2832673,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "aef09d1b5d0f090513945320a013cf5cf4bb99a59fa80990492631da23dfeaa7"
+    },
+    "4K": {
+     "key": "textures/pluto.4K.ktx2",
+     "bytes": 7028323,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "1561fd707e3767de6c150ed84e1c096d410619de78b721271be374f9957575f4"
+    },
+    "8K": {
+     "key": "textures/pluto.8K.ktx2",
+     "bytes": 25809650,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "0ca1056a692f2571d30ba0f14e7a06860d974a65d4cd6e8c10bdad6d78c2f987"
+    }
+   }
+  },
+  {
+   "id": "pluto_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/pluto_bright.FHD.ktx2",
+     "bytes": 1628788,
+     "width": 1920,
+     "height": 960,
+     "sha256": "b2b677b03d0d7f4e5ee1d27df79c874b2ae14bf0915d7fcdbe5def897f343173"
+    },
+    "QHD": {
+     "key": "textures/pluto_bright.QHD.ktx2",
+     "bytes": 2870575,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "10ea47c41e225b0b3ecf33409e6734bf326c3eeb12813bcfa5eec92c0ade5a66"
+    },
+    "4K": {
+     "key": "textures/pluto_bright.4K.ktx2",
+     "bytes": 7218370,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "b7cb154c1014e8fe737ee80f27d4e3a0ebcca4b8c5fa8bcf39907ada2034df47"
+    },
+    "8K": {
+     "key": "textures/pluto_bright.8K.ktx2",
+     "bytes": 27167010,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "bff64657737b4ea9b54c82306d066455c0954e85d7dcf4c42c462c23a3d87639"
+    }
+   }
+  },
+  {
+   "id": "rhea",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/rhea.FHD.ktx2",
+     "bytes": 2368587,
+     "width": 1920,
+     "height": 960,
+     "sha256": "9c3ab351bcbdefc6585ea4057f4a5bf10b116b6ee9394cc447fd6969e8b9cccf"
+    },
+    "QHD": {
+     "key": "textures/rhea.QHD.ktx2",
+     "bytes": 4200673,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "de470399ce63f60eb5c7725003d3fb0a3095be9f55ba3509af6c931e2ffb2ef7"
+    },
+    "4K": {
+     "key": "textures/rhea.4K.ktx2",
+     "bytes": 10611517,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "06e5ca6f37d4e01ef034dcbf415c9ab4d07b5250f6172c3c8a6bcceced2dea53"
+    },
+    "8K": {
+     "key": "textures/rhea.8K.ktx2",
+     "bytes": 40794146,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "c9f4c25886aec112c15246f6bc015280cee6ebab3cad4a646a6620d6ff0bbb0a"
+    }
+   }
+  },
+  {
+   "id": "rhea_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/rhea_bright.FHD.ktx2",
+     "bytes": 2370074,
+     "width": 1920,
+     "height": 960,
+     "sha256": "34c031e4204046caae538b72401becec3641a77e7bd82f21f61778229523b383"
+    },
+    "QHD": {
+     "key": "textures/rhea_bright.QHD.ktx2",
+     "bytes": 4206961,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "79842218315f6642f46593100b314e0aa4d8794363b2500238c58888828ab586"
+    },
+    "4K": {
+     "key": "textures/rhea_bright.4K.ktx2",
+     "bytes": 10671254,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "4cfe8e6debcb3c999031edadeb9869383a4c09e9e4b291aae850b1d2e678671e"
+    },
+    "8K": {
+     "key": "textures/rhea_bright.8K.ktx2",
+     "bytes": 41348310,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "52ee8d5068eff7b3bcb3bb0c72f594dcc0c821afd5e26ca91ff9d389128764bf"
+    }
+   }
+  },
+  {
+   "id": "saturn",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/saturn.FHD.ktx2",
+     "bytes": 1668760,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0cf71872a79872c0e040291b45625fb66a4f437b4bf88de9510a98971c8573f2"
+    },
+    "QHD": {
+     "key": "textures/saturn.QHD.ktx2",
+     "bytes": 2795264,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "cfa1d4883a1a828743934dba9cb262ea8535f64a9438e5bbd66f413855ba1e38"
+    },
+    "4K": {
+     "key": "textures/saturn.4K.ktx2",
+     "bytes": 5258375,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "3ec03d588ebc56db1b7c0bb4fb9c8c3995b9ddb05ef8a403210856eea3f7f3e3"
+    },
+    "8K": {
+     "key": "textures/saturn.8K.ktx2",
+     "bytes": 15568522,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "70ca01f28c01bf82f41ab8960725bb7e4d734b0e6299f25ce7496201ce3e873a"
+    }
+   }
+  },
+  {
+   "id": "saturn_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/saturn_bright.FHD.ktx2",
+     "bytes": 582796,
+     "width": 1920,
+     "height": 960,
+     "sha256": "7ba0f4802344cda5d90a3b404d223b736752f30f73e59d6b292cfcd3c4af6bd1"
+    },
+    "QHD": {
+     "key": "textures/saturn_bright.QHD.ktx2",
+     "bytes": 992354,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "f30d33085d53898456ebc4ad44b80f860e91020ef0191d7c6257daffb2daa6ef"
+    },
+    "4K": {
+     "key": "textures/saturn_bright.4K.ktx2",
+     "bytes": 1989927,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "f36188f15f0f679d1ea837126d51fda6f740b3f136981cb7936f2352e5881bab"
+    },
+    "8K": {
+     "key": "textures/saturn_bright.8K.ktx2",
+     "bytes": 6374625,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "ea289009c3a549e424b01b01b22e3d560ad09119a5ddd0ccfc2bc6e0f476d07d"
+    }
+   }
+  },
+  {
+   "id": "skybox",
+   "kind": "skybox",
+   "grades": {
+    "FHD": {
+     "key": "textures/skybox.FHD.ktx2",
+     "bytes": 1867824,
+     "width": 1920,
+     "height": 960,
+     "sha256": "7d6e03654cd9d46b5fe4fe74a9054954bb0fdb1995206ef5e9938578a50f953b"
+    },
+    "QHD": {
+     "key": "textures/skybox.QHD.ktx2",
+     "bytes": 3243183,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "12f7c869b7ef57bc45498dad2d3291187e5dade078471213801b4d712fda9913"
+    },
+    "4K": {
+     "key": "textures/skybox.4K.ktx2",
+     "bytes": 8026487,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "4ea1cdfed0e9353a4439098e422464aaa8c9a20f995ad8fe21aa3fd082052b96"
+    },
+    "8K": {
+     "key": "textures/skybox.8K.ktx2",
+     "bytes": 31370654,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "9b351dde713070e9ed2dbecd63fed28e2af6e80aa98de3acaaaff70b355261d0"
+    }
+   }
+  },
+  {
+   "id": "sun",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/sun.FHD.ktx2",
+     "bytes": 2244861,
+     "width": 1920,
+     "height": 960,
+     "sha256": "9ce8eb94d58cf990cd6ff7c005fa46e071cd442de1a35388f02d7110035c7097"
+    },
+    "QHD": {
+     "key": "textures/sun.QHD.ktx2",
+     "bytes": 3951420,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "1e7d822cd0e2eb7a73383f4e449657661c5f9d2850fc0c72375cadd414bc9678"
+    },
+    "4K": {
+     "key": "textures/sun.4K.ktx2",
+     "bytes": 9770631,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "79fc833d18f96fb82a9f1b00971a876b9c0ba86fe84e2bfaf2b1e3df4d06ada1"
+    },
+    "8K": {
+     "key": "textures/sun.8K.ktx2",
+     "bytes": 37727348,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "9e16ac93300424aafc2575f95407a5f6e58531d335d0990c55badca9f439a749"
+    }
+   }
+  },
+  {
+   "id": "sun-flame",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/sun-flame.FHD.ktx2",
+     "bytes": 2290169,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0a6779b3d99454718457d03fd6ce71aecff00d2213ca349bc3cf4284f07f3a8d"
+    },
+    "QHD": {
+     "key": "textures/sun-flame.QHD.ktx2",
+     "bytes": 4013459,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "4f1be32e44839faebfd43d4453a90d6739b29c140ca0ec452011d42da7f4dff2"
+    },
+    "4K": {
+     "key": "textures/sun-flame.4K.ktx2",
+     "bytes": 9921824,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "5beb44d53d9a427716745f222df8e32091b68b013fe05bef5054a7ec225a0639"
+    },
+    "8K": {
+     "key": "textures/sun-flame.8K.ktx2",
+     "bytes": 36987429,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "e933205d91b9723d2612f4767612a5bd0f6dad07b291af5b598ff4e2f3a46731"
+    }
+   }
+  },
+  {
+   "id": "sun_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/sun_bright.FHD.ktx2",
+     "bytes": 2001154,
+     "width": 1920,
+     "height": 960,
+     "sha256": "e8b04cce4ccdd2459d09f7cff42ba29af3cf5cac04973e564e0e1b9a9de9d50b"
+    },
+    "QHD": {
+     "key": "textures/sun_bright.QHD.ktx2",
+     "bytes": 3494223,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "d9e5048206b2c80a0bf21b99e0ebed8623b570d0be3bbc7e8c799c1c8b9702e6"
+    },
+    "4K": {
+     "key": "textures/sun_bright.4K.ktx2",
+     "bytes": 8563846,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "239462bf91f8f9eb0e29024727a1828f387f7b3770728654f8a91ad79b4db2ff"
+    },
+    "8K": {
+     "key": "textures/sun_bright.8K.ktx2",
+     "bytes": 32962148,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "dcc5439de513dacecffaad3f984181bfd3d762dff94ea4e6574fd9f1783e9cd2"
+    }
+   }
+  },
+  {
+   "id": "tethys",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/tethys.FHD.ktx2",
+     "bytes": 2357498,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0ed734833877069a57fd1540c91d2d4d8cf7204225bbe896d98a96d2805c1ac6"
+    },
+    "QHD": {
+     "key": "textures/tethys.QHD.ktx2",
+     "bytes": 4175980,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "71ad6512a60546b13ba68d8377136d97eebd6fe32f8d6dc9252a56306447143d"
+    },
+    "4K": {
+     "key": "textures/tethys.4K.ktx2",
+     "bytes": 10535102,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "a3cd39dd0e2f3fde017e7441fba38b1576bfa0e85194362a8571cae20cccf300"
+    },
+    "8K": {
+     "key": "textures/tethys.8K.ktx2",
+     "bytes": 40176102,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "031cb7b2461c412529891a4d678766efff9e0947d5ac27c0a637fe523a24c4fe"
+    }
+   }
+  },
+  {
+   "id": "tethys_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/tethys_bright.FHD.ktx2",
+     "bytes": 2361673,
+     "width": 1920,
+     "height": 960,
+     "sha256": "e8a4dbd99d1bd3697874ce860d1a00fd5b9720aa695cbccc71bba06875b8f16c"
+    },
+    "QHD": {
+     "key": "textures/tethys_bright.QHD.ktx2",
+     "bytes": 4189306,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "caceb64275ba7fe66089994c6fac4b154bc7f63c5e03850244e3e99e6cdb38ca"
+    },
+    "4K": {
+     "key": "textures/tethys_bright.4K.ktx2",
+     "bytes": 10616910,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "dbe8fbe1740736fda315e853941fecc6ba8cb4a9d40470d062d398b2264fbe54"
+    },
+    "8K": {
+     "key": "textures/tethys_bright.8K.ktx2",
+     "bytes": 40843239,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "5af2a0b9ecef2aa0995825c07e99e9004883fca0ae631a202342799917d7744e"
+    }
+   }
+  },
+  {
+   "id": "triton",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/triton.FHD.ktx2",
+     "bytes": 1392743,
+     "width": 1920,
+     "height": 1226,
+     "sha256": "19902a8534e6d097918a77e6d554bf7a3581f54e287065a7356e33d5b9734d1c"
+    },
+    "QHD": {
+     "key": "textures/triton.QHD.ktx2",
+     "bytes": 2447513,
+     "width": 2560,
+     "height": 1635,
+     "sha256": "7f2b399b854ba0d1ce83a0cc4713c907c0ac41a6b4bf378c294000df5fba363f"
+    },
+    "4K": {
+     "key": "textures/triton.4K.ktx2",
+     "bytes": 6033204,
+     "width": 4096,
+     "height": 2615,
+     "sha256": "620b977db8d5d9a094f493b898169c131999a5063843c50b0015e29453796bfd"
+    },
+    "8K": {
+     "key": "textures/triton.8K.ktx2",
+     "bytes": 21805762,
+     "width": 8192,
+     "height": 5231,
+     "sha256": "ae3304cf6ff23ade4f9c7b9d20bd6b1febd16d5855e09939c340e3bc4bc2ee9a"
+    }
+   }
+  },
+  {
+   "id": "triton_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/triton_bright.FHD.ktx2",
+     "bytes": 1408388,
+     "width": 1920,
+     "height": 1216,
+     "sha256": "79d0cfb43f6b1aacb32f3d3711cd5b47ecb7283550f995bd00c95d07af9cd8ad"
+    },
+    "QHD": {
+     "key": "textures/triton_bright.QHD.ktx2",
+     "bytes": 2474265,
+     "width": 2560,
+     "height": 1621,
+     "sha256": "50430aac019098d4605d3b8238d263d1a619da256c0b5b4b34a53baa79dfa6e4"
+    },
+    "4K": {
+     "key": "textures/triton_bright.4K.ktx2",
+     "bytes": 6173008,
+     "width": 4096,
+     "height": 2594,
+     "sha256": "1c833ded518f3e3687b1c63080b6c119cc57bf2d36e28d1eaa48f4696e0e1202"
+    },
+    "8K": {
+     "key": "textures/triton_bright.8K.ktx2",
+     "bytes": 22814814,
+     "width": 8192,
+     "height": 5188,
+     "sha256": "1c185d0766355e60831500a558cb9eb5ebffd6f4be72ffeaf6b30a053acbde4e"
+    }
+   }
+  },
+  {
+   "id": "uranus",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/uranus.FHD.ktx2",
+     "bytes": 114657,
+     "width": 1920,
+     "height": 960,
+     "sha256": "cc1b045b859de75f3af4fc681e8faac5af63d5aa3225c5ac30246ad46cf20eea"
+    },
+    "QHD": {
+     "key": "textures/uranus.QHD.ktx2",
+     "bytes": 141846,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "52dae63c335e05acd37a4b8011cd077081b24a0ca0e4e4afd12a88c3f5b16646"
+    },
+    "4K": {
+     "key": "textures/uranus.4K.ktx2",
+     "bytes": 169112,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "71167d2e7000c87c736e0ab53adb9b3684d107664ed08308d327b75889e9520e"
+    },
+    "8K": {
+     "key": "textures/uranus.8K.ktx2",
+     "bytes": 404433,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "eac10f9c1fa442837dbf678fc555e02858aaba46f2567def7709b5bd9ef4b0e3"
+    }
+   }
+  },
+  {
+   "id": "uranus_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/uranus_bright.FHD.ktx2",
+     "bytes": 87011,
+     "width": 1920,
+     "height": 960,
+     "sha256": "06288ebf775ab3ddee541d810cadfedecf12961c5fe924506366304697f3c22c"
+    },
+    "QHD": {
+     "key": "textures/uranus_bright.QHD.ktx2",
+     "bytes": 110859,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "1ee717f046f6e0b1ebeb63090c96b49ac868d50aa00837c8e4350afc889e05ad"
+    },
+    "4K": {
+     "key": "textures/uranus_bright.4K.ktx2",
+     "bytes": 129646,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "76416e4f4d66748d7e4619c6107a57804b565ec8bd644399c237071fc598c27c"
+    },
+    "8K": {
+     "key": "textures/uranus_bright.8K.ktx2",
+     "bytes": 251994,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "d6e01189c16803e9bef0c8a7a475c1c1451a5ccf15bc264a852db7f43873e2f6"
+    }
+   }
+  },
+  {
+   "id": "venus",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/venus.FHD.ktx2",
+     "bytes": 2126354,
+     "width": 1920,
+     "height": 960,
+     "sha256": "0263d4fa5edc13e0d6a3cdcff62c45ac2a7a68c3ea085a1d56aee2abb58c4ec4"
+    },
+    "QHD": {
+     "key": "textures/venus.QHD.ktx2",
+     "bytes": 3773632,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "45ba3132570c585b86ce9c20ea6f9dfbe19cf3b3faf4c320b38e0e5b9207cd93"
+    },
+    "4K": {
+     "key": "textures/venus.4K.ktx2",
+     "bytes": 9739855,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "666055b198c8932e58ab2849b84bdbc4e112350be062d8a9f719db963521e859"
+    },
+    "8K": {
+     "key": "textures/venus.8K.ktx2",
+     "bytes": 37584557,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "e99d3891b3bb762f264170eb655bcba70b1e7cd4345bb666e7e55c5666067832"
+    }
+   }
+  },
+  {
+   "id": "venus_bright",
+   "kind": "texture",
+   "grades": {
+    "FHD": {
+     "key": "textures/venus_bright.FHD.ktx2",
+     "bytes": 2129264,
+     "width": 1920,
+     "height": 960,
+     "sha256": "783e2528e34bb3058b12612740c82973a852c9c92570097b817bf2214e0f081c"
+    },
+    "QHD": {
+     "key": "textures/venus_bright.QHD.ktx2",
+     "bytes": 3791778,
+     "width": 2560,
+     "height": 1280,
+     "sha256": "16c99bea7b3d93d0aba4f5d93d27effa7a70b27c568d22b10054ae5d613fa1b3"
+    },
+    "4K": {
+     "key": "textures/venus_bright.4K.ktx2",
+     "bytes": 9778492,
+     "width": 4096,
+     "height": 2048,
+     "sha256": "394713ef69e7a0211554bae64cae0a3930ddf4ce20ef26b8614f8e526271dd50"
+    },
+    "8K": {
+     "key": "textures/venus_bright.8K.ktx2",
+     "bytes": 38112610,
+     "width": 8192,
+     "height": 4096,
+     "sha256": "330bf74363c345015ae9c1bec63fdd3186d1c0c2b5c15798b199851798b993ca"
+    }
+   }
+  }
+ ],
+ "manifestSha256": "99ed82744c04b8db9e533fd588c3c051f9c8f98d1436e6750cd0d9825eef8d92"
+}
